@@ -1,0 +1,25 @@
+{
+    "patients": {
+        "202": {
+            "name": "ajman",
+            "age": "25",
+            "gender": "male",
+            "history": []
+        }
+    },
+    "doctors": {
+        "101": {
+            "name": "haja",
+            "specialty": "heart speacilist"
+        }
+    },
+    "appointments": [
+        {
+            "patient_id": "202",
+            "doctor_id": "101",
+            "date": "2026-01-13",
+            "time": "02:30"
+        }
+    ],
+    "bills": []
+}
